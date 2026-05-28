@@ -276,7 +276,7 @@ server <- function(input, output) {
     colour_choice <- case_when(
       percent_value < 30 ~ "green",
       percent_value < 40 ~ "yellow",
-      TRUE ~ "red"
+      .default ~ "blue"
     )
     
     valueBox(
@@ -300,7 +300,7 @@ server <- function(input, output) {
     colour_choice <- case_when(
       percent_value >= 95 ~ "green",
       percent_value >= 90 ~ "yellow",
-      TRUE ~ "red"
+      TRUE ~ "blue"
     )
     
     valueBox(
